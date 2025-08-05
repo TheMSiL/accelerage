@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Accelerage</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./output.css" />
+	</head>
+
+	<body class="font-sans text-base text-shaft">
+		<!-- Navigation button -->
+		<div class="fixed top-4 right-4 z-50">
+			<a
+				href="admin-accounts.html"
+				class="inline-flex items-center px-4 py-2 bg-primary text-white rounded-lg hover:bg-opacity-90 transition-colors font-medium text-sm"
+			>
+				Next Page →
+			</a>
+		</div>
+
+		<div
+			class="flex items-center justify-center w-full h-full min-h-screen min-w-screen p-5 sm:p-12"
+		>
+			<div
+				class="flex lg:flex-row flex-col items-stretch gap-[50px] xl:gap-[150px]"
+			>
+				<div
+					class="lg:max-w-[25rem] flex flex-col justify-between self-stretch"
+				>
+					<div class="flex items-center gap-5">
+						<img
+							class="w-[9.250rem] h-7"
+							src="/public/images/logo.svg"
+							alt="logo"
+						/>
+						<span class="block w-[0.063rem] h-8 bg-mercury"></span>
+						<div class="flex items-center gap-[0.625rem] text-l">
+							<div
+								class="w-[3.125rem] flex items-center justify-center rounded font-bold text-white bg-flamingo h-[1.375rem]"
+							>
+								BETA
+							</div>
+							<p class="text-base font-medium">Prod</p>
+						</div>
+					</div>
+					<div class="xl:mb-16 mb-8 mt-auto">
+						<h1
+							class="lg:text-4xl sm:text-5xl text-3xl xl:text-5xl text-primary lg:mt-0 mt-5 mb-5 font-medium"
+						>
+							Security Check
+						</h1>
+						<p class="text-xl">Enter the code we just sent to name@gmail.com</p>
+					</div>
+					<form class="w-full">
+						<div
+							class="xl:mb-16 mb-8 grid grid-cols-4 items-center justify-items-center gap-2 text-primary text-2xl"
+						>
+							<input
+								placeholder="-"
+								class="code-input"
+								type="text"
+								maxlength="1"
+							/>
+							<input
+								placeholder="-"
+								class="code-input"
+								type="text"
+								maxlength="1"
+							/>
+							<input
+								placeholder="-"
+								class="code-input"
+								type="text"
+								maxlength="1"
+							/>
+							<input
+								placeholder="-"
+								class="code-input"
+								type="text"
+								maxlength="1"
+							/>
+						</div>
+
+						<div class="flex lg:flex-col sm:flex-row flex-col gap-4">
+							<button type="submit" class="btn btn-primary">Submit</button>
+							<button type="button" class="btn btn-secondary">
+								Resend Code
+							</button>
+						</div>
+					</form>
+					<p class="font-semibold mt-10 lg:mt-auto">
+						Please <a href="#" class="underline">contact support</a> in case if
+						you forgot password or want to change it.
+					</p>
+				</div>
+				<div class="relative sm:block hidden">
+					<p
+						class="absolute sm:top-12 top-4 left-4 sm:left-12 text-white text-lg sm:text-xl font-semibold max-w-[95%] sm:max-w-[90%] lg:max-w-[27rem]"
+					>
+						// Manage your subscriptions conveniently and quickly with
+						Accelerage
+					</p>
+					<img class="max-w-[46rem]" src="../assets/log_img.png" alt="img" />
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

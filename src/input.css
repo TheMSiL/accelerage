@@ -1,0 +1,276 @@
+@import './table.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--header-height: 73px;
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	transition: background 0.5s ease, color 0.2s ease, border 0.2s ease,
+		fill 0.2s ease;
+}
+
+main {
+	flex: 1;
+}
+
+@layer components {
+	.wrapper {
+		@apply min-h-screen flex flex-col justify-between;
+	}
+	.btn {
+		@apply font-semibold w-full h-12 rounded-lg;
+	}
+
+	.btn-primary {
+		@apply bg-primary text-white hover:bg-flamingo focus:bg-sunshade disabled:bg-mercury disabled:text-dove;
+	}
+
+	.btn-secondary {
+		@apply bg-white text-primary border border-primary hover:border-flamingo hover:bg-serenade hover:text-flamingo focus:border-sunshade  focus:bg-white focus:text-primary disabled:text-chalice disabled:border-chalice disabled:pointer-events-none;
+	}
+
+	.btn-orange {
+		@apply text-white bg-flamingo hover:bg-sunshade focus:bg-texas disabled:bg-mercury disabled:text-dove;
+	}
+
+	.btn-neutral {
+		@apply bg-white text-primary border border-chalice hover:border-primary hover:bg-alabaster  focus:border-primary  focus:bg-white disabled:text-chalice disabled:border-chalice disabled:pointer-events-none;
+	}
+
+	.btn-control {
+		@apply text-dove hover:text-primary disabled:text-chalice active:text-flamingo;
+	}
+
+	.btn-control svg path {
+		@apply fill-current;
+	}
+
+	.input-wrapper {
+		@apply flex flex-col gap-1 font-medium mb-7 relative;
+	}
+
+	.input-wrapper--copy {
+		@apply mb-0;
+	}
+
+	.input-wrapper--copy svg {
+		@apply fill-dove cursor-pointer;
+	}
+
+	.input-wrapper input:disabled ~ svg {
+		@apply cursor-default;
+	}
+
+	.input-wrapper input:disabled ~ svg path {
+		@apply fill-chalice;
+	}
+
+	.input-field,
+	.select-field {
+		@apply w-full h-12 px-4 rounded-lg text-primary border outline-none placeholder:text-chalice border-mercury hover:border-primary focus:border-flamingo active:placeholder:text-primary;
+	}
+	.select-field {
+		@apply appearance-none text-chalice focus:text-primary;
+	}
+	.input-field.short {
+		@apply w-[6.625rem] py-2 px-[0.625rem] text-sm;
+	}
+
+	.input-field:disabled,
+	.select-field:disabled {
+		@apply border-mercury placeholder:text-chalice;
+	}
+
+	.field-disabled label {
+		@apply text-mercury;
+	}
+
+	.input-wrapper svg {
+		@apply absolute right-4 top-11;
+	}
+
+	.input-wrapper svg path {
+		@apply fill-shaft;
+	}
+
+	.field-disabled svg path {
+		@apply fill-mercury;
+	}
+
+	.input-wrapper.error input {
+		@apply border-cinnabar placeholder:text-primary;
+	}
+
+	.input-wrapper.error label {
+		@apply text-cinnabar;
+	}
+
+	.code-input {
+		@apply rounded-lg border border-mercury hover:border-primary focus:border-flamingo active:border-mercury h-16 w-[4.5rem] text-center text-2xl placeholder:text-dove outline-none;
+	}
+
+	.code-input.error {
+		@apply border-cinnabar;
+	}
+
+	.select-arrow {
+		@apply h-4 w-4 pointer-events-none;
+	}
+
+	.btn-create {
+		@apply py-2 px-[0.625rem] text-sm font-semibold flex items-center gap-2 rounded-lg bg-flamingo hover:bg-sunshade focus:bg-texas text-white disabled:bg-mercury disabled:text-dove;
+	}
+
+	.btn-create:disabled svg path {
+		@apply fill-dove;
+	}
+
+	.btn-export {
+		@apply font-semibold flex items-center gap-2 text-primary hover:text-flamingo focus:text-texas disabled:text-dove text-sm;
+	}
+
+	.btn-export svg path {
+		@apply fill-current transition-none;
+	}
+
+	.btn-full_screen {
+		@apply font-semibold flex items-center gap-2 text-primary hover:text-flamingo focus:text-primary disabled:text-dove flex-shrink-0;
+	}
+
+	.nav-item {
+		@apply font-semibold text-smx py-1 px-2 flex items-center w-fit  gap-[0.625rem] rounded-md active:bg-serenade active:text-flamingo cursor-pointer hover:bg-sunshade hover:text-white;
+	}
+
+	.nav-item.active-nav {
+		@apply bg-serenade text-flamingo  hover:bg-sunshade hover:text-white;
+	}
+
+	.nav-item svg path {
+		@apply fill-current transition-none;
+	}
+
+	.btn-arrow {
+		@apply w-8 h-8 rounded-[6.25rem] bg-shaft flex items-center justify-center disabled:bg-[#eee] hover:bg-flamingo;
+	}
+
+	.btn-arrow_reverse {
+		@apply rotate-180;
+	}
+
+	.btn-arrow:disabled svg path {
+		@apply fill-chalice;
+	}
+
+	.checkbox_wrapper {
+		@apply flex items-center gap-2 text-sm;
+	}
+
+	.custom-checkbox {
+		@apply rounded-[5px] border-[0.094rem] cursor-pointer flex-shrink-0 border-chalice w-4 h-4 flex items-center justify-center bg-white hover:border-flamingo active:border-sunshade;
+	}
+
+	.custom-checkbox.checked {
+		@apply bg-flamingo border-transparent;
+	}
+
+	.status {
+		@apply flex items-center gap-1 px-[6px]  text-smx font-medium w-fit rounded;
+	}
+
+	.status svg {
+		@apply fill-current;
+	}
+
+	.status-success {
+		@apply bg-frost  text-salad;
+	}
+	.status-onHold {
+		@apply bg-serenade text-sunshade;
+	}
+
+	.status-canceled {
+		@apply bg-mercury  text-dove;
+	}
+
+	.status-failed {
+		@apply bg-chablis  text-cinnabar;
+	}
+
+	.status-blocked {
+		@apply bg-varden  text-flamingo;
+	}
+
+	.overlay {
+		@apply fixed w-full h-full z-10 top-0 left-0 bg-overlay;
+	}
+
+	.dropdown {
+		@apply rounded-lg cursor-default border-mercury border shadow-middle absolute p-4 top-full left-0 mt-2 bg-white w-full hidden;
+	}
+
+	.dropdown-view_item {
+		@apply flex items-center justify-between text-sm font-medium text-dove cursor-pointer hover:text-primary;
+	}
+
+	.dropdown-view_item.active {
+		@apply text-primary;
+	}
+
+	.columns-dropdown {
+		@apply overflow-y-auto overflow-x-hidden max-h-[20rem];
+	}
+
+	.columns-dropdown_item {
+		@apply flex items-center justify-between py-[0.625rem] border-b border-b-mercury;
+	}
+
+	.status-dropdown-item {
+		@apply flex items-center justify-between pb-3;
+	}
+
+	.status-dropdown-item:last-child {
+		@apply pb-0;
+	}
+
+	.columns-dropdown_item:last-child {
+		@apply border-b-0;
+	}
+
+	.table-filter_item {
+		@apply p-2 rounded-lg border border-transparent bg-white flex items-center justify-between gap-2 cursor-pointer relative;
+	}
+
+	.table-filter_item.active {
+		@apply border-mercury bg-alabaster;
+	}
+
+	.table-filter_item:first-child.active {
+		@apply bg-white;
+	}
+
+	.table-filter_item span {
+		@apply font-medium text-sm text-primary mr-1;
+	}
+
+	.table-filter_item--num {
+		@apply flex items-center justify-center w-5 h-5 rounded-[50%] bg-flamingo text-xs font-semibold text-white;
+	}
+
+	.table-filter_item--search--active {
+		width: 327px;
+	}
+}
+
+.columns-dropdown::-webkit-scrollbar,
+.table-container::-webkit-scrollbar,
+.sub-info-scrolled::-webkit-scrollbar {
+	width: 0;
+	height: 0;
+}

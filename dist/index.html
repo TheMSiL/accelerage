@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Accelerage</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./output.css" />
+	</head>
+
+	<body class="font-sans text-base text-shaft">
+		<!-- Navigation button -->
+		<div class="fixed top-4 right-4 z-50">
+			<a
+				href="login-2.html"
+				class="inline-flex items-center px-4 py-2 bg-primary text-white rounded-lg hover:bg-opacity-90 transition-colors font-medium text-sm"
+			>
+				Next Page →
+			</a>
+		</div>
+
+		<div
+			class="flex items-center justify-center w-full h-full min-h-screen min-w-screen p-5 sm:p-12"
+		>
+			<div
+				class="flex lg:flex-row flex-col items-stretch gap-[50px] xl:gap-[150px]"
+			>
+				<div
+					class="lg:max-w-[25rem] flex flex-col justify-between self-stretch"
+				>
+					<div class="flex items-center gap-5">
+						<img
+							class="w-[9.250rem] h-7"
+							src="/public/images/logo.svg"
+							alt="logo"
+						/>
+						<span class="block w-[0.063rem] h-8 bg-mercury"></span>
+						<div class="flex items-center gap-[0.625rem] text-l">
+							<div
+								class="w-[3.125rem] flex items-center justify-center rounded font-bold text-white bg-flamingo h-[1.375rem]"
+							>
+								BETA
+							</div>
+							<p class="text-base font-medium">Prod</p>
+						</div>
+					</div>
+					<h1
+						class="lg:text-4xl sm:text-5xl text-3xl xl:text-5xl text-primary xl:mb-16 mb-5 mt-5 xl:mt-auto font-medium"
+					>
+						Log in to your Account
+					</h1>
+					<form class="w-full">
+						<div class="input-wrapper field-disabled">
+							<label class="text-sm mb-1 block" for="emailD">Email</label>
+							<input
+								placeholder="Enter your email"
+								class="input-field"
+								type="email"
+								id="emailD"
+								name="emailD"
+								disabled
+							/>
+						</div>
+
+						<div class="input-wrapper relative">
+							<label class="text-sm mb-1 block" for="email">Email</label>
+							<input
+								placeholder="Enter your email"
+								class="input-field"
+								type="email"
+								id="email"
+								name="email"
+							/>
+						</div>
+
+						<button class="btn btn-primary">Continue</button>
+					</form>
+					<p class="font-semibold lg:mt-auto mt-10">
+						Please <a href="#" class="underline">contact support</a> in case if
+						you forgot password or want to change it.
+					</p>
+				</div>
+				<div class="relative sm:block hidden">
+					`
+					<p
+						class="absolute sm:top-12 top-4 left-4 sm:left-12 text-white text-lg sm:text-xl font-semibold max-w-[95%] sm:max-w-[90%] lg:max-w-[27rem]"
+					>
+						// Manage your subscriptions conveniently and quickly with
+						Accelerage
+					</p>
+					<img class="lg:max-w-[50vw]" src="../assets/log_img.png" alt="img" />
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
